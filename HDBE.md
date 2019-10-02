@@ -28,6 +28,10 @@
 
 * 1991, Visual Programming Language (VPL) [[Link](https://en.wikipedia.org/wiki/Visual_programming_language)]
 
+* 1991-2011, Celestino Soddu, papers on Generative Design [[Link](http://www.generativedesign.com/papers.html)]
+
+* 1991, Generative design [[Link](https://en.wikipedia.org/wiki/Generative_design)]
+
 * 1993, Non-Uniform Rational Basis-Spline (NURBS) [[Link](https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline)]
 
 * 1993, Lawrence Berkeley National Lab, Building Design Advisor (BDA) [[Link](https://buildings.lbl.gov/sites/default/files/38584.pdf)] [[Home](http://gaia.lbl.gov/BDA/)]
@@ -36,9 +40,13 @@
 
 * 1997, Taha Khedro and Paul Teicholz, The Federation of Collaborative Design Agents (FCDA) [[Link](https://pdfs.semanticscholar.org/1226/75ca77c28ff6faa4138e73e0fb5fc670adbe.pdf)]
 
+* 1998, Gary William Flake, The Computational Beauty of Nature: Computer Explorations of Fractals, Chaos, Complex Systems, and Adaptation [[Link](https://mitpress.mit.edu/books/computational-beauty-nature)]
+
 * 2000, Brad Schell and Joe Esch, SketchUp [[Link](https://en.wikipedia.org/wiki/SketchUp)]
 
 * 2000, Leonid Raiz and Gábor Bojár, Revit [[Link](https://en.wikipedia.org/wiki/Autodesk_Revit)]
+
+* 2001, John Maeda, Design by Numbers [[Link](https://mitpress.mit.edu/books/design-numbers)]
 
 * 2003, Bentley Systems, Generative Components (GC) [[Link](https://en.wikipedia.org/wiki/GenerativeComponents)]
 
@@ -49,6 +57,7 @@
 * 2008, Patrick Schumacher, Parametricism [[Link](https://pdfs.semanticscholar.org/9e53/d30b6dc461658455ba40a029bcd810da9a4b.pdf)]
 
 * ?,?, Dynamo BIM [[Link](https://dynamobim.org/)]
+
 
 ### References
 [1] https://www.archdaily.com/302490/a-brief-history-of-bim
