@@ -10,7 +10,7 @@
 
 * 1977, Charles Eastman, GLIDE (Graphical Language for Interactive Design) [[Link](https://www.researchgate.net/publication/234805111_GLIDE_a_language_for_design_information_systems)]
 
-* 1979, Aart Bijl, Integrated CAAD systems (EdCAAD) & HUMAN KNOWLEDGE: Al & CAD
+* 1979, Aart Bijl, Integrated CAAD systems (EdCAAD) & HUMAN KNOWLEDGE: Al & CAD [[Link](http://www.iaarc.org/publications/fulltext/Human_knowledge_AI_&_CAD.PDF)]
 
 * 1980′s, GDS, Cedar (Cedar DBMS), Sonata [[Link](https://en.wikipedia.org/wiki/Sonata_(building_design_software))] and Reflex [[Link](https://en.wikipedia.org/wiki/Reflex_(building_design_software))]
 
