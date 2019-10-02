@@ -14,7 +14,7 @@
 
 * 1980′s, GDS, Cedar (Cedar DBMS), Sonata [[Link](https://en.wikipedia.org/wiki/Sonata_(building_design_software))] and Reflex [[Link](https://en.wikipedia.org/wiki/Reflex_(building_design_software))]
 
-* 1982, Gábor Bojár, ArchiCAD
+* 1982, Gábor Bojár, ArchiCAD (Radar CH) [[Link](https://en.wikipedia.org/wiki/ArchiCAD)]
 
 * 1986, RUCAPS software System [[Link](https://en.wikipedia.org/wiki/RUCAPS)]
 
@@ -28,7 +28,7 @@
 
 * 1997, Taha Khedro and Paul Teicholz, The Federation of Collaborative Design Agents (FCDA) [[Link](https://pdfs.semanticscholar.org/1226/75ca77c28ff6faa4138e73e0fb5fc670adbe.pdf)]
 
-* 2000, Leonid Raiz and Gábor Bojár, Revit
+* 2000, Leonid Raiz and Gábor Bojár, Revit [[Link](https://en.wikipedia.org/wiki/Autodesk_Revit)]
 
 * 2003, Bentley Systems, Generative Components (GC) [[Link](https://en.wikipedia.org/wiki/GenerativeComponents)]
 
