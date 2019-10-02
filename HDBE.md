@@ -24,7 +24,7 @@
 
 * 1986, RUCAPS software System [[Link](https://en.wikipedia.org/wiki/RUCAPS)]
 
-* 1988, Paul Teicholz, four-dimensional
+* 1988, Paul Teicholz, Four-dimensional
 
 * 1993, Lawrence Berkeley National Lab, Building Design Advisor (BDA) [[Link](https://buildings.lbl.gov/sites/default/files/38584.pdf)] [[Home](http://gaia.lbl.gov/BDA/)]
 
