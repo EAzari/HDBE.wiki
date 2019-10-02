@@ -14,17 +14,19 @@
 
 ## Database Building Design
 
-* 1974, Charles Eastman, Building Description System (BDS)
+* 1974, Charles Eastman, Building Description System (BDS) [[Link](https://files.eric.ed.gov/fulltext/ED113833.pdf)]
 
-* 1977, Charles Eastman, GLIDE (Graphical Language for Interactive Design)
+* 1977, Charles Eastman, GLIDE (Graphical Language for Interactive Design) [[Link](https://www.researchgate.net/publication/234805111_GLIDE_a_language_for_design_information_systems)]
 
-* 1980′s, GDS, EdCAAD, Cedar, RUCAPS, Sonata and Reflex
+* 1979, Aart Bijl, Integrated CAAD systems (EdCAAD) & HUMAN KNOWLEDGE: Al & CAD
 
-* 1986, RUCAPS software System
+* 1980′s, GDS, Cedar (Cedar DBMS), Sonata [[Link](https://en.wikipedia.org/wiki/Sonata_(building_design_software))] and Reflex [[Link](https://en.wikipedia.org/wiki/Reflex_(building_design_software))]
+
+* 1986, RUCAPS software System [[Link](https://en.wikipedia.org/wiki/RUCAPS)]
 
 * 1988, Paul Teicholz, four-dimensional
 
-* 1993, Lawrence Berkeley National Lab, Building Design Advisor (BDA)
+* 1993, Lawrence Berkeley National Lab, Building Design Advisor (BDA) [[Link](https://buildings.lbl.gov/sites/default/files/38584.pdf)] [[Home](http://gaia.lbl.gov/BDA/)]
 
 ## Virtual Building
 
@@ -37,6 +39,8 @@
 * 1995, International Foundation Class (IFC)
 
 ## Contemporary Practice and Design Academics
+
+* 1997, Taha Khedro and Paul Teicholz, Federation of Collaborative Design Agents (FCDA) [[Link](https://pdfs.semanticscholar.org/1226/75ca77c28ff6faa4138e73e0fb5fc670adbe.pdf)]
 
 * 2003, Bentley Systems, Generative Components (GC)
 
