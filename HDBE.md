@@ -36,17 +36,17 @@
 
 ## Towards a Collaborative Architecture
 
-* 1995, International Foundation Class (IFC)
+* 1995, International Foundation Class (IFC) [[Link](https://en.wikipedia.org/wiki/Industry_Foundation_Classes)] [[Home](https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/)] 
 
 ## Contemporary Practice and Design Academics
 
 * 1997, Taha Khedro and Paul Teicholz, Federation of Collaborative Design Agents (FCDA) [[Link](https://pdfs.semanticscholar.org/1226/75ca77c28ff6faa4138e73e0fb5fc670adbe.pdf)]
 
-* 2003, Bentley Systems, Generative Components (GC)
+* 2003, Bentley Systems, Generative Components (GC) [[Link](https://en.wikipedia.org/wiki/GenerativeComponents)]
 
-* 2006, Gehry Technologies, Digital Project
+* 2006, Gehry Technologies, Digital Project [[Link](https://en.wikipedia.org/wiki/Digital_Project)]
 
-* 2008, Patrick Schumacher, Parametricism
+* 2008, Patrick Schumacher, Parametricism [[Link](https://pdfs.semanticscholar.org/9e53/d30b6dc461658455ba40a029bcd810da9a4b.pdf)]
 
 ### References
 [1] https://www.archdaily.com/302490/a-brief-history-of-bim
