@@ -6,6 +6,8 @@
 
 * 1970s and 1980s, Constructive Solid Geometry (CSG) [[Link](https://en.wikipedia.org/wiki/Constructive_solid_geometry)] and Boundary Representation (BRep) [[Link](https://en.wikipedia.org/wiki/Boundary_representation)]
 
+* 1972, Isaac Nassi and Ben Shneiderman, Nassi–Shneiderman diagram (NSD) [[Link](https://en.wikipedia.org/wiki/Nassi%E2%80%93Shneiderman_diagram)]
+
 * 1974, Charles Eastman, Building Description System (BDS) [[Link](https://files.eric.ed.gov/fulltext/ED113833.pdf)]
 
 * 1977, Charles Eastman, GLIDE (Graphical Language for Interactive Design) [[Link](https://www.researchgate.net/publication/234805111_GLIDE_a_language_for_design_information_systems)]
@@ -21,6 +23,10 @@
 * 1986, RUCAPS software System [[Link](https://en.wikipedia.org/wiki/RUCAPS)]
 
 * 1988, Paul Teicholz, Four-Dimensional
+
+* 1991, Microsoft, Visual Basic [[Link](https://en.wikipedia.org/wiki/Visual_Basic)]
+
+* ?, Visual Programming Language (VPL) [[Link](https://en.wikipedia.org/wiki/Visual_programming_language)]
 
 * 1993, Non-Uniform Rational Basis-Spline (NURBS) [[Link](https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline)]
 
