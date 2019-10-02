@@ -32,7 +32,7 @@
 
 * 1993, Lawrence Berkeley National Lab, Building Design Advisor (BDA) [[Link](https://buildings.lbl.gov/sites/default/files/38584.pdf)] [[Home](http://gaia.lbl.gov/BDA/)]
 
-* 1995, International Foundation Class (IFC) [[Link](https://en.wikipedia.org/wiki/Industry_Foundation_Classes)] [[Home](https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/)] 
+* 1995, Industry Foundation Class (IFC) [[Link](https://en.wikipedia.org/wiki/Industry_Foundation_Classes)] [[Home](https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/)] 
 
 * 1997, Taha Khedro and Paul Teicholz, The Federation of Collaborative Design Agents (FCDA) [[Link](https://pdfs.semanticscholar.org/1226/75ca77c28ff6faa4138e73e0fb5fc670adbe.pdf)]
 
