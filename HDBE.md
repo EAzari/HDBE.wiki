@@ -58,7 +58,7 @@
 
 * 2008, Patrick Schumacher, Parametricism [[Link](https://pdfs.semanticscholar.org/9e53/d30b6dc461658455ba40a029bcd810da9a4b.pdf)]
 
-* 2012,Autodesk, Dynamo BIM [[Link](https://dynamobim.org/)]
+* 2012, Autodesk, Dynamo BIM [[Link](https://dynamobim.org/)]
 
 
 ### References
