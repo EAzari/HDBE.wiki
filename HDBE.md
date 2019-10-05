@@ -6,6 +6,8 @@
 
 * 1970s and 1980s, Constructive Solid Geometry (CSG) [[Link](https://en.wikipedia.org/wiki/Constructive_solid_geometry)] and Boundary Representation (BRep) [[Link](https://en.wikipedia.org/wiki/Boundary_representation)]
 
+* 1970, John T. Lyle, Regenerative Design [[Link](https://en.wikipedia.org/wiki/John_T._Lyle)]
+
 * 1972, Isaac Nassi and Ben Shneiderman, Nassi–Shneiderman Diagram (NSD) [[Link](https://en.wikipedia.org/wiki/Nassi%E2%80%93Shneiderman_diagram)]
 
 * 1974, Charles Eastman, Building Description System (BDS) [[Link](https://files.eric.ed.gov/fulltext/ED113833.pdf)]
